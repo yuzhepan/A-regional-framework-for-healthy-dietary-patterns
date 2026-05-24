@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm-cache/
+.vite/
+*.tsbuildinfo
+*.log
+research/eastdiet/*.pdf
+research/eastdiet/*.xlsx
+research/eastdiet/*.zip
+research/eastdiet/*.json
+research/eastdiet/*.html
+research/eastdiet/code_repository/
